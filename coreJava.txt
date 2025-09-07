@@ -1,0 +1,61 @@
+Core Java Concepts
+Topics
+
+• What is Java
+• Features of Java
+• JDK JRE & JVM
+• Object, Class and Method
+• Naming Convention in Java.
+• Decision Making in Java.
+• Java Variables.
+• Java Return Type.
+• Constructors in Java.
+• Static keyword in java.
+• Static Blocks.
+• Static in Java.
+• Static Class.
+• This keyword in java
+• Inheritance in Java
+• Aggregation in Java
+• Java Polymorphism
+• Method Overloading
+• Method Overriding in Java
+• Interface in Java
+• Abstract classes
+• Access Modifier
+• Java Enum
+• Type conversion in Java with Examples
+• Final Keyword In Java
+• Runtime Polymorphism in Java
+• Static Binding and Dynamic Binding
+• Java instance of
+• Encapsulation in Java
+• What is Abstraction
+• Wrapper classes in Java
+• String In Java
+• Java String Buffer class
+• Java StringBuilder class
+• Exception in Java
+• throw exception in java
+• throws Keyword
+• Collections in Java
+• List
+• Set
+• Queue
+• Map
+• Cloning in java
+• Java Anonymous inner class and Garbage collection
+• Comparable in java
+• Comparator in java
+• Hashing in Java
+• Multithreading in java
+ Java Iterator
+ Java Wrapper Classes
+ Java Exceptions
+ Java RegEx
+ Java Threads
+Java File Handling
+ Java Files
+ Java Create/Write
+ FilesJava Read Files
+ Java Delete Files
